@@ -32,7 +32,7 @@ exports.coins = {
         },
         generator: 'btcGenerator',
         downloadWallet: 'https://z.cash/',
-        explorer: "https://zecblockexplorer.com/",
+        explorer: "https://zecblock.com/",
         trade: "https://ex.xbts.io/market/XBTSX.ZEC_XBTSX.USDT",
         brainWallet: true,
         bip38: true,
